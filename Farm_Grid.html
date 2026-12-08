@@ -3,10 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Farm Grid · Sustainable farming</title>
-<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=r4xV0yT9j_holOv9vkQs6veLSFDvjdTiKIVC4bvN5tYyyv0dChwvnP5nvLo2K70epH1HIsuEIi0Vv3AblD3qOOD0BlaPYQ5CNWO2DtyxlY44GUUq5U6BHXdydc5t95QuyBG3VJ-yEz_805XoiSotx3Z8VyOHIxUUFxRjX4CUssQPEGTWvi7IOm2_fOrJMUWB47DJ9dOFXzoXPXmpKNSVcis2Bb_VqQplI-8injtSOYvP4Dc7QXmbKrhCKayXhg61s-i5fIcMt1k1Si23zyIvq5vPYOglS0lwqnuP7WexxzGH4j6bsI2WMd0hbfK9UYjj" charset="UTF-8"></script><style>
+<style>
 :root{color-scheme:light;--ink:#17382b;--muted:#405a51;--paper:#f4f5ed;--line:#d4ded1;--white:#fff;--green:#245841}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}main{max-width:1130px;margin:auto;padding:22px}h1,h2,p{margin:0 0 8px}h1{font-size:clamp(30px,5vw,49px);line-height:1.05;letter-spacing:-.045em}h2{font-size:20px}.head,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.head{margin-bottom:17px}.sub,small{color:var(--muted)}button,a,select{font:inherit}button,select,.link{border:1px solid #aabbad;border-radius:7px;background:white;color:var(--ink);padding:7px 11px;cursor:pointer}.link{text-decoration:none;display:inline-block}button.primary,button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #005eb8;outline-offset:2px}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:12px}.stats div,.panel{background:white;border:1px solid var(--line);border-radius:10px;padding:12px}.stats strong{display:block;font-size:clamp(17px,3vw,27px)}.panel{margin-bottom:12px}.modes{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.tile{position:relative;min-width:0;min-height:55px;padding:5px 2px;border:1px solid #405c4755;display:grid;align-content:center;justify-items:center;font-weight:700;line-height:1.1}.tile span:first-child{font-size:11px}.tile .terrain{font-size:10px;font-weight:500}.tile.selected{outline:3px solid #133e75;outline-offset:-3px}.tile .warn{position:absolute;top:3px;right:3px;color:#391b00;background:#ffdc8b;border-radius:4px;padding:1px 3px;font-size:11px}.legend{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;margin:8px 0 0}.swatch{padding:3px 7px;border-radius:4px}.controls{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px}.controls button{margin:3px 0}.status{min-height:42px;margin:10px 0;color:var(--ink)}dialog{max-width:min(520px,calc(100% - 24px));border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink)}dialog::backdrop{background:#14271dcc}dialog label,dialog select{display:block;margin:6px 0;width:100%}dialog menu{padding:0;margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap}.sheet{overflow:auto;max-height:380px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{background:white;position:sticky;top:0}td:first-child,th:first-child{text-align:left}canvas{width:100%;height:185px;display:block}details{margin-top:10px}summary{cursor:pointer} [hidden]{display:none!important}@media(max-width:650px){main{padding:9px}.stats{grid-template-columns:repeat(3,1fr)}.controls{grid-template-columns:1fr}.tile{min-height:48px;font-size:11px}.tile .terrain{display:none}.modes button{font-size:13px;padding:6px}}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:12px}.stats div,.panel{background:white;border:1px solid var(--line);border-radius:10px;padding:12px}.stats strong{display:block;font-size:clamp(17px,3vw,27px)}.panel{margin-bottom:12px}.modes{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.tile{position:relative;min-width:0;min-height:55px;padding:5px 2px;border:1px solid #405c4755;display:grid;align-content:center;justify-items:center;font-weight:700;line-height:1.1}.tile span:first-child{font-size:11px}.tile .terrain{font-size:10px;font-weight:500}.tile.selected{outline:3px solid #133e75;outline-offset:-3px}.tile .warn{position:absolute;top:3px;right:3px;color:#391b00;background:#ffdc8b;border-radius:4px;padding:1px 3px;font-size:11px}.legend{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;margin:8px 0 0}.swatch{padding:3px 7px;border-radius:4px}.controls{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px}.controls button{margin:3px 0}.status{min-height:42px;margin:10px 0;color:var(--ink)}dialog{max-width:min(520px,calc(100% - 24px));border:1px solid var(--line);border-radius:12px;padding:20px;color:var(--ink)}dialog::backdrop{background:#14271dcc}dialog label,dialog select{display:block;margin:6px 0;width:100%}dialog menu{padding:0;margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap}.sheet{overflow:auto;max-height:380px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th{background:white;position:sticky;top:0}td:first-child,th:first-child{text-align:left}canvas{width:100%;height:185px;display:block}details{margin-top:10px}summary{cursor:pointer}[hidden]{display:none!important}@media(max-width:650px){main{padding:9px}.stats{grid-template-columns:repeat(3,1fr)}.controls{grid-template-columns:1fr}.tile{min-height:48px;font-size:11px}.tile .terrain{display:none}.modes button{font-size:13px;padding:6px}}
 .tile{border:3px solid var(--terrain)}
 .tile.selected{outline:2px solid #172f4b;outline-offset:-6px;box-shadow:inset 0 0 0 3px white}
 .terrain-key{border:3px solid var(--terrain);background:#fff}
@@ -49,32 +49,8 @@ dialog{max-height:85vh;overflow:auto}
 <script>
 'use strict';
 const START=2600, AREA=5, LIMIT=100;
-const uses={
- wheat:{label:'Wheat',zone:'Crops',icon:'W',buy:165,revenue:24,cost:11},
- chickpeas:{label:'Chickpeas',zone:'Crops',icon:'C',buy:151,revenue:20,cost:9.2},
- sorghum:{label:'Sorghum',zone:'Crops',icon:'G',buy:167,revenue:23,cost:10},
- beef:{label:'Beef cattle',zone:'Livestock',icon:'Bf',buy:200,revenue:23,cost:11},
- pigs:{label:'Pigs',zone:'Livestock',icon:'P',buy:190,revenue:28,cost:17},
- chickens:{label:'Chickens',zone:'Livestock',icon:'Ch',buy:175,revenue:23,cost:13},
- sheep:{label:'Sheep',zone:'Livestock',icon:'S',buy:145,revenue:17,cost:7.6},
- habitat:{label:'Habitat',zone:'Ecological',icon:'H',buy:105,revenue:0,cost:.45}
-};
-const changes={
- tractor:{label:'Tractor access',icon:'T',price:180,group:'Infrastructure',zone:'Crops',info:'Cuts crop operating costs. Adds fuel emissions unless cleaner equipment is installed.'},
- fertiliser:{label:'Fertiliser',icon:'F',price:35,group:'Inputs',zone:'Crops',info:'Improves fertility and raises yield on low-fertility land. Adds 7 credits per turn and can add nutrient pollution in heavy rain.'},
- pesticide:{label:'Pesticide',icon:'P',price:35,group:'Inputs',zone:'Crops',info:'Reduces pest losses, especially in warm, wet weather. Adds 5 credits per turn and reduces beneficial wildlife.'},
- herbicide:{label:'Herbicide',icon:'H',price:30,group:'Inputs',zone:'Crops',info:'Reduces weed competition for 4 credits per turn. Reduced ground cover can increase erosion.'},
- herd:{label:'Herd rotation',icon:'HR',price:95,group:'Regeneration',zone:'Livestock',info:'Rotates sheep or cattle through resting paddocks. Reduces erosion and improves soil at a small running cost.'},
- cover:{label:'Cover crops',icon:'CC',price:80,group:'Regeneration',zone:'Crops',info:'Protects soil and builds habitat. Takes some moisture and productive capacity, especially on dry turns.'},
- compost:{label:'Manure or compost',icon:'M',price:75,group:'Regeneration',zone:'Crops',info:'Adds fertility and organic matter. Nearby livestock reduce the cost of sourcing manure. Heavy rain can carry some nutrients to the creek.'},
- biodiversity:{label:'Biodiversity zone',icon:'BZ',price:65,group:'Water and habitat',zone:'Ecological',info:'Improves habitat on this square and helps nearby crops resist pests. Costs 1 credit per turn to manage.'},
- wetland:{label:'Constructed wetland',icon:'W',price:190,group:'Water and habitat',zone:'Ecological',info:'Available on low-lying ecological land beside or containing the creek. Traps part of the pollution from nearby squares and builds habitat.'},
- solar:{label:'Solar infrastructure',icon:'☀',price:160,group:'Clean energy',info:'Reduces operating energy costs and emissions on a production square.'},
- clean:{label:'Low-emission equipment',icon:'LE',price:150,group:'Clean energy',info:'Reduces fuel costs and emissions on a production square, including tractor use.'},
- irrigation:{group:'Infrastructure',zone:'Crops',label:'Irrigation',icon:'I',price:135,info:'Adds water in dry turns if the farm has enough stored water. Operating irrigation costs credits and reduces stored water.'},
- rotation:{group:'Regeneration',zone:'Crops',label:'Crop rotation',icon:'R',price:90,info:'Alternates the planted crop with a different crop every five turns. A legume phase helps rebuild fertility. Earnings change with each crop.'},
- buffer:{group:'Water and habitat',label:'Creek buffer',icon:'B',price:110,info:'Available on farmland with a creek. Sets aside 15% of the square and reduces sediment pollution from it and nearby squares. It also builds habitat.'}
-};
+const uses={wheat:{label:'Wheat',zone:'Crops',icon:'W',buy:165,revenue:24,cost:11},chickpeas:{label:'Chickpeas',zone:'Crops',icon:'C',buy:151,revenue:20,cost:9.2},sorghum:{label:'Sorghum',zone:'Crops',icon:'G',buy:167,revenue:23,cost:10},beef:{label:'Beef cattle',zone:'Livestock',icon:'Bf',buy:200,revenue:23,cost:11},pigs:{label:'Pigs',zone:'Livestock',icon:'P',buy:190,revenue:28,cost:17},chickens:{label:'Chickens',zone:'Livestock',icon:'Ch',buy:175,revenue:23,cost:13},sheep:{label:'Sheep',zone:'Livestock',icon:'S',buy:145,revenue:17,cost:7.6},habitat:{label:'Habitat',zone:'Ecological',icon:'H',buy:105,revenue:0,cost:.45}};
+const changes={tractor:{label:'Tractor access',icon:'T',price:180,group:'Infrastructure',zone:'Crops',info:'Cuts crop operating costs. Adds fuel emissions unless cleaner equipment is installed.'},fertiliser:{label:'Fertiliser',icon:'F',price:35,group:'Inputs',zone:'Crops',info:'Improves fertility and raises yield on low-fertility land. Adds 7 credits per turn and can add nutrient pollution in heavy rain.'},pesticide:{label:'Pesticide',icon:'P',price:35,group:'Inputs',zone:'Crops',info:'Reduces pest losses, especially in warm, wet weather. Adds 5 credits per turn and reduces beneficial wildlife.'},herbicide:{label:'Herbicide',icon:'H',price:30,group:'Inputs',zone:'Crops',info:'Reduces weed competition for 4 credits per turn. Reduced ground cover can increase erosion.'},herd:{label:'Herd rotation',icon:'HR',price:95,group:'Regeneration',zone:'Livestock',info:'Rotates sheep or cattle through resting paddocks. Reduces erosion and improves soil at a small running cost.'},cover:{label:'Cover crops',icon:'CC',price:80,group:'Regeneration',zone:'Crops',info:'Protects soil and builds habitat. Takes some moisture and productive capacity, especially on dry turns.'},compost:{label:'Manure or compost',icon:'M',price:75,group:'Regeneration',zone:'Crops',info:'Adds fertility and organic matter. Nearby livestock reduce the cost of sourcing manure. Heavy rain can carry some nutrients to the creek.'},biodiversity:{label:'Biodiversity zone',icon:'BZ',price:65,group:'Water and habitat',zone:'Ecological',info:'Improves habitat on this square and helps nearby crops resist pests. Costs 1 credit per turn to manage.'},wetland:{label:'Constructed wetland',icon:'W',price:190,group:'Water and habitat',zone:'Ecological',info:'Available on low-lying ecological land beside or containing the creek. Traps part of the pollution from nearby squares and builds habitat.'},solar:{label:'Solar infrastructure',icon:'☀',price:160,group:'Clean energy',info:'Reduces operating energy costs and emissions on a production square.'},clean:{label:'Low-emission equipment',icon:'LE',price:150,group:'Clean energy',info:'Reduces fuel costs and emissions on a production square, including tractor use.'},irrigation:{group:'Infrastructure',zone:'Crops',label:'Irrigation',icon:'I',price:135,info:'Adds water in dry turns if the farm has enough stored water. Operating irrigation costs credits and reduces stored water.'},rotation:{group:'Regeneration',zone:'Crops',label:'Crop rotation',icon:'R',price:90,info:'Alternates the planted crop with a different crop every five turns. A legume phase helps rebuild fertility. Earnings change with each crop.'},buffer:{group:'Water and habitat',label:'Creek buffer',icon:'B',price:110,info:'Available on farmland with a creek. Sets aside 15% of the square and reduces sediment pollution from it and nearby squares. It also builds habitat.'}};
 const $=id=>document.getElementById(id), bound=(x,a,b)=>Math.max(a,Math.min(b,x));
 const avg=(a)=>a.length?a.reduce((s,x)=>s+x,0)/a.length:0;
 const round=x=>Math.round(x), index=x=>bound(x,-5,5);
@@ -82,291 +58,45 @@ const score=x=>(x>=.05?'+':'')+(Math.abs(x)<.05?0:x).toFixed(1);
 const credit=x=>round(x).toLocaleString('en-AU');
 const palette=['#e69b95','#edb3a5','#f1c6a9','#f4d9b5','#f3e6ca','#eeeede','#deeac7','#c8e2b4','#a9d4a1','#90c58d','#76b67c'];
 const landColour={Crops:'#f2db9e',Livestock:'#bcdde7',Ecological:'#badbb0'};
-const terrainStyles={
- flat:{label:'Flat farmland',short:'Flat',colour:'#a87947'},
- slope:{label:'Sloped farmland',short:'▴ Slope',colour:'#684321'},
- creek:{label:'Farmland with a creek',short:'≋ Creek',colour:'#2175a9'}
-};
+const terrainStyles={flat:{label:'Flat farmland',short:'Flat',colour:'#a87947'},slope:{label:'Sloped farmland',short:'▴ Slope',colour:'#684321'},creek:{label:'Farmland with a creek',short:'≋ Creek',colour:'#2175a9'}};
 const tileTerrain=t=>terrainStyles[t.creek?'creek':t.slope?'slope':'flat'];
 const modes=['Land use','Improvements','Economic','Ecological','Combined'];
-const climates={
- temperate:{label:'Temperate woodland',chance:.66,rain:35,temp:14,span:19,loss:2.5,water:72,note:'Moderate rainfall and milder turns. Wheat and sheep suit the cooler conditions.'},
- mediterranean:{label:'Mediterranean shrubland',chance:.49,rain:28,temp:16,span:20,loss:2.65,water:67,note:'More dry turns and warmer conditions. Watch stored water and compare drought-tolerant enterprises.'},
- tropical:{label:'Tropical savanna',chance:.76,rain:55,temp:23,span:13,loss:3.6,water:80,note:'Warmer turns and heavier rain. Sorghum suits the heat. Protect the creek when runoff rises.'}
-};
-const weatherAt=(turn,climate)=>{
- const c=climates[climate];
- const rng=n=>{const x=Math.sin(turn*29.273+n*137.03)*12345.678;return x-Math.floor(x)};
- return {rain:rng(1)<c.chance?round(4+c.rain*rng(2)**1.4):0,temp:round(c.temp+c.span*rng(3))};
-};
-const terrain=(row,col)=>{
- const creek=[2,2,3,3,4][row];
- return {creek:col===creek,slope:col===0||col===7||row===0, distance:Math.abs(col-creek)};
-};
-function makeFarm(climate='temperate'){
- return {climate,turn:0,cash:START,started:false,ended:false,water:climates[climate].water,creek:70,stress:0,weather:null,history:[],tiles:Array.from({length:40},(_,id)=>{
-  const row=Math.floor(id/8), col=id%8, land=terrain(row,col), soil=land.slope?63:land.creek?73:69;
-  return {...land,id,soil,fert:68,bio:55,base:[soil,68,55],use:null,mods:{},recent:[],runoff:0};
- })};
-}
+const climates={temperate:{label:'Temperate woodland',chance:.66,rain:35,temp:14,span:19,loss:2.5,water:72,note:'Moderate rainfall and milder turns. Wheat and sheep suit the cooler conditions.'},mediterranean:{label:'Mediterranean shrubland',chance:.49,rain:28,temp:16,span:20,loss:2.65,water:67,note:'More dry turns and warmer conditions. Watch stored water and compare drought-tolerant enterprises.'},tropical:{label:'Tropical savanna',chance:.76,rain:55,temp:23,span:13,loss:3.6,water:80,note:'Warmer turns and heavier rain. Sorghum suits the heat. Protect the creek when runoff rises.'}};
+const weatherAt=(turn,climate)=>{const c=climates[climate];const rng=n=>{const x=Math.sin(turn*29.273+n*137.03)*12345.678;return x-Math.floor(x)};return {rain:rng(1)<c.chance?round(4+c.rain*rng(2)**1.4):0,temp:round(c.temp+c.span*rng(3))}};
+const terrain=(row,col)=>{const creek=[2,2,3,3,4][row];return {creek:col===creek,slope:col===0||col===7||row===0,distance:Math.abs(col-creek)}};
+function makeFarm(climate='temperate'){return {climate,turn:0,cash:START,started:false,ended:false,water:climates[climate].water,creek:70,stress:0,weather:null,history:[],tiles:Array.from({length:40},(_,id)=>{const row=Math.floor(id/8),col=id%8,land=terrain(row,col),soil=land.slope?63:land.creek?73:69;return {...land,id,soil,fert:68,bio:55,base:[soil,68,55],use:null,mods:{},recent:[],runoff:0}})}}
 let farm=makeFarm(), selected=new Set(),mode='Land use', message='Buy at least one square and keep some cash for running costs.';
 const owned=()=>farm.tiles.filter(t=>t.use);
 const tileName=t=>String.fromCharCode(65+Math.floor(t.id/8))+(t.id%8+1);
-function measurements(){
- const t=owned(), soil=index(avg(t.map(x=>(x.soil-x.base[0])/8))), fert=index(avg(t.map(x=>(x.fert-x.base[1])/8))), bio=index(avg(t.map(x=>(x.bio-x.base[2])/8)));
- const water=index((farm.water-climates[farm.climate].water)/14), creek=index((farm.creek-70)/8);
- const emissions=index(avg(farm.history.slice(-5).map(r=>r.emissionsScore)));
- return {soil,fert,bio,water,creek,emissions,env:avg([soil,fert,bio,water,creek,emissions])};
-}
-function tileScores(t){
- const economic=index(avg(t.recent)/10);
- const measures=[t.soil,t.fert,t.bio].map((x,i)=>index((x-t.base[i])/8));
- const ecological=avg(measures),combined=avg([economic,ecological]);
- return {economic,ecological,combined,warning:Math.min(economic,...measures)<=-2.5};
-}
+function measurements(){const t=owned(),soil=index(avg(t.map(x=>(x.soil-x.base[0])/8))),fert=index(avg(t.map(x=>(x.fert-x.base[1])/8))),bio=index(avg(t.map(x=>(x.bio-x.base[2])/8)));const water=index((farm.water-climates[farm.climate].water)/14),creek=index((farm.creek-70)/8);const emissions=index(avg(farm.history.slice(-5).map(r=>r.emissionsScore)));return {soil,fert,bio,water,creek,emissions,env:avg([soil,fert,bio,water,creek,emissions])}}
+function tileScores(t){const economic=index(avg(t.recent)/10);const measures=[t.soil,t.fert,t.bio].map((x,i)=>index((x-t.base[i])/8));const ecological=avg(measures),combined=avg([economic,ecological]);return {economic,ecological,combined,warning:Math.min(economic,...measures)<=-2.5}}
 const neighbours=(a,b)=>Math.abs(Math.floor(a.id/8)-Math.floor(b.id/8))+Math.abs(a.id%8-b.id%8)<=1;
 const landCost=(t,key)=>uses[key].buy+(t.creek?35:0)-(t.slope?20:0);
-function buy(list,key){
- if (!uses[key]||!list.length||list.some(t=>t.use)) return false;
- const cost=list.reduce((s,t)=>s+landCost(t,key),0);
- if(cost>farm.cash)return false;
- farm.cash-=cost;list.forEach(t=>{t.use=key;t.current=key});
- return true;
-}
-function improve(list,key){
- if(!changes[key]||!list.length||list.some(t=>!eligible(t,key)))return false;
- const cost=list.length*changes[key].price;
- if(cost>farm.cash)return false;
- farm.cash-=cost;
- list.forEach(t=>{t.mods[key]=true;if(key==='rotation')t.rotationStart=farm.turn});
- return true;
-}
-function eligible(t,key){
- if(!t.use||t.mods[key]||!changes[key])return false;
- if(key==='buffer')return t.creek;
- if(key==='wetland')return t.use==='habitat'&&t.distance<=1&&!t.slope;
- if(key==='herd')return ['sheep','beef'].includes(t.use);
- if(key==='solar'||key==='clean')return t.use!=='habitat';
- return changes[key].zone===uses[t.use].zone;
-}
-function advance(){
- if(!farm.started||farm.ended)return;
- farm.turn++;
- const w=farm.weather=weatherAt(farm.turn,farm.climate), tiles=owned();
- const irrigationDemand=w.rain<15?12*tiles.filter(t=>t.mods.irrigation).length:0;
- farm.water=bound(farm.water+w.rain*.43-climates[farm.climate].loss,0,100);
- const released=Math.min(farm.water,irrigationDemand);
- farm.water-=released;
- let earned=0,runoff=0,pollutionPrevented=0,wetlandPrevented=0,emissionsLoad=0,emissionsBase=0;
- for(const t of tiles){
-  const habitat=t.use==='habitat', crop=uses[t.use].zone==='Crops';
-  const mods=t.mods;
-  const rotation=mods.rotation;
-  const swap=rotation&&Math.floor((farm.turn-1-t.rotationStart)/5)%2===1;
-  t.current=swap?(t.use==='chickpeas'?(farm.climate==='tropical'?'sorghum':'wheat'):'chickpeas'):t.use;
-  const u=uses[t.current], legume=t.current==='chickpeas';
-  const irrigation=t.mods.irrigation&&irrigationDemand?12*released/irrigationDemand:0;
-  const friendly=tiles.some(other=>other!==t&&other.use==='habitat'&&neighbours(t,other));
-  const intensive=['pigs','chickens'].includes(t.current);
-  const heatLimit=t.current==='sorghum'?33:t.current==='beef'?31:28;
-  const heat=Math.max(0,w.temp-heatLimit)*.035;
-  const waterFactor=intensive?bound(.94-heat*.55+w.rain*.002,.68,1.08):bound(.62+(w.rain+irrigation)*.019-heat+(t.current==='sorghum'?.10:0)-(mods.cover&&w.rain<12?.045:0),.32,1.2);
-  const pestPressure=crop?bound(.055+(w.temp-20)*.004+(w.rain>20?.045:0)-(friendly?.03:0)-(tiles.some(n=>n.mods.biodiversity&&neighbours(t,n))?.04:0),0,.2):0;
-  const soilFactor=intensive?1:bound(.47+(t.soil+t.fert)/245,.39,1.26);
-  const inputBoost=(mods.fertiliser?Math.max(0,(85-t.fert)*.003):0)+(mods.herbicide?.065:0);
-  const yieldFactor=waterFactor*soilFactor*(1+inputBoost-pestPressure*(mods.pesticide?.2:1))*(friendly?1.045:1)*(mods.buffer?.85:1)*(mods.cover?.96:1);
-  const revenue=AREA*u.revenue*yieldFactor;
-  const manureNearby=mods.compost&&tiles.some(n=>uses[n.use].zone==='Livestock'&&neighbours(t,n));
-  const cost=AREA*u.cost+(irrigation>0?5+irrigation*.32:0)+(rotation?2:0)+(mods.buffer?1:0)+(mods.fertiliser?7:0)+(mods.pesticide?5:0)+(mods.herbicide?4:0)+(mods.herd?2:0)+(mods.cover?2:0)+(mods.compost?(manureNearby?2:4):0)+(mods.biodiversity?1:0)+(mods.wetland?2:0)-(mods.tractor?8:0)-(mods.solar?5:0)-(mods.clean?3:0);
-  const baselineLoad=habitat?.15:t.current==='beef'?4:t.current==='sheep'?2.6:intensive?2.2:1.5;
-  emissionsBase+=baselineLoad;
-  emissionsLoad+=Math.max(.1,baselineLoad+(mods.tractor?.6:0)+(mods.fertiliser?.35:0)+(irrigation>0?.4:0)-(mods.solar?.55:0)-(mods.clean?(mods.tractor?.85:.45):0));
-  const margin=revenue-cost;
-  t.recent=[...t.recent.slice(-4),margin];
-  earned+=margin;
-  const erosive=Math.max(0,w.rain-18)/10;
-  const covered=habitat||rotation||mods.cover||mods.herd;
-  const erosionWithoutBuffer=erosive*(covered?.16:crop?1.05:.59)*(t.slope?1.4:1)*(mods.herbicide?1.2:1);
-  const erosion=erosionWithoutBuffer*(t.mods.buffer?.78:1);
-  const filtered=tiles.some(other=>other.mods.buffer&&neighbours(t,other));
-  const reachesCreek=t.distance<2?1:.35;
-  const nutrients=erosive*(mods.fertiliser?.32:0)+erosive*(mods.compost?.12:0)+erosive*(intensive?.46:0);
-  const unfiltered=(erosionWithoutBuffer+nutrients)*reachesCreek;
-  const afterBuffer=(erosion+nutrients)*reachesCreek*(filtered?.22:1);
-  const wetland=tiles.some(n=>n.mods.wetland&&neighbours(t,n));
-  t.runoff=afterBuffer*(wetland?.45:1);
-  t.pollutionPrevented=unfiltered-afterBuffer;
-  t.wetlandPrevented=afterBuffer-t.runoff;
-  pollutionPrevented+=t.pollutionPrevented;
-  wetlandPrevented+=t.wetlandPrevented;
-  runoff+=t.runoff;
-  t.soil=bound(t.soil+(habitat?.72:rotation?.43:t.mods.buffer?.09:crop?-.32:-.12)-erosion+(mods.herd?.46:0)+(mods.cover?.37:0)+(mods.compost?.23:0)-(intensive?.14:0),0,100);
-  t.fert=bound(t.fert+(habitat?.43:rotation?(legume?.9:-.33):legume?.38:crop?-.62:-.16)-erosion*.21+(mods.fertiliser?.65:0)+(mods.compost?.45:0)+(mods.cover?.24:0)+(mods.herd?.25:0),0,100);
-  t.bio=bound(t.bio+(habitat?.85:rotation?.23:crop?-.24:-.07)+(friendly?.13:0)+(mods.buffer?.68:0)+(mods.cover?.27:0)+(mods.herd?.16:0)+(mods.biodiversity?.52:0)+(mods.wetland?.43:0)-(mods.pesticide?.58:0)-(mods.herbicide?.23:0),0,100);
- }
- farm.creek=bound(farm.creek+.63+Math.min(1.15,tiles.filter(t=>t.mods.buffer).length*.24)-runoff*.9,0,100);
- farm.cash+=earned;
- const emissionsScore=index((emissionsBase-emissionsLoad)*4/tiles.length);
- const record={turn:farm.turn,cash:farm.cash,profit:farm.cash-START,earned,runoff,pollutionPrevented,wetlandPrevented,emissionsLoad,emissionsScore,...w};
- farm.history.push(record);
- const m=measurements(), profit=record.profit;
- Object.assign(record,m);
- const crisis=farm.cash< -300||Math.min(m.creek,m.soil,m.fert)< -3.5;
- farm.stress=crisis?farm.stress+1:0;
- const warnings=[];
- if(farm.cash<400)warnings.push('Cash is low.');
- if(m.creek<=-2)warnings.push('Creek quality is declining. Try protecting nearby squares.');
- if(m.soil<=-2||m.fert<=-2)warnings.push('Soil or fertility is declining. Check the Ecological map.');
- const detail=runoff>1.2?'Rain carried pollution towards the creek.':released>0?'Irrigation used stored water.':w.rain===0?'A dry turn reduced production.':'Check the map for changes.';
- message='Turn '+farm.turn+' earned '+credit(earned)+' credits. '+detail+' '+warnings.join(' ');
- if(farm.stress>=3){farm.ended=true;message='Farm collapsed after three turns in crisis. '+message}
- else if(farm.turn===LIMIT){farm.ended=true;message=(profit>0&&m.env>=0&&Math.min(m.creek,m.soil,m.fert,m.bio,m.water,m.emissions)>=-2?'Goal met: profitable farm and stable or improving environment. ':'Goal missed. Check profit and the environmental measures in Farm records. ')+message}
-}
-function render(){
- const m=measurements();
- $('climate').value=farm.climate;
- $('climate').disabled=owned().length>0||farm.started;
- $('climateSetup').hidden=farm.started;
- $('biome').textContent=climates[farm.climate].label;
- $('climateNote').textContent=climates[farm.climate].note;
- $('stats').innerHTML=[['Turn',farm.turn+' / 100'],['Cash',credit(farm.cash)+' cr'],['Net profit',credit(farm.cash-START)+' cr'],['Environment',score(m.env)],['Creek quality',score(m.creek)]].map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('');
- for(const button of $('modes').children)button.setAttribute('aria-pressed',button.textContent===mode);
- const plain=modes.indexOf(mode)<2;
- const focus=document.activeElement?.dataset.tile;
- $('grid').innerHTML=farm.tiles.map(t=>{
-  const s=tileScores(t), current=s[mode.toLowerCase()], land=t.use&&uses[t.current];
-  const colour=!land?'#e3e8df':plain?landColour[land.zone]:palette[round(current)+5];
-  const value=!land?'–':plain?land.icon:score(current);
-  const icons=Object.keys(t.mods).map(k=>changes[k].icon).join(' ');
-  const terrain=tileTerrain(t);
-  const mark=land&&s.warning&&mode==='Combined'?'<span class="warn" aria-label="Warning">!</span>':'';
-  return '<button class="tile'+(selected.has(t.id)?' selected':'')+'" style="background:'+colour+';--terrain:'+terrain.colour+'" data-tile="'+t.id+'" aria-label="'+tileName(t)+' '+(land?land.label:'unowned')+' '+terrain.label+(plain?'':' '+value)+'" aria-pressed="'+selected.has(t.id)+'"><span>'+tileName(t)+'</span><span>'+value+(mode==='Improvements'&&icons?' · '+icons:'')+'</span><span class="terrain">'+terrain.short+'</span>'+mark+'</button>';
- }).join('');
- if(focus!==undefined)$('grid').querySelector('[data-tile="'+focus+'"]')?.focus();
- $('legend').innerHTML=plain?Object.entries(landColour).map(([k,v])=>'<span class="swatch" style="background:'+v+'">'+k+'</span>').join('')+'<span>Grey: unowned</span>'+(mode==='Improvements'?'<span>Select a square to see its installed improvements.</span>':''):[-5,-3,0,3,5].map(x=>'<span class="swatch" style="background:'+palette[x+5]+'">'+score(x)+'</span>').join('')+'<span>Declining to improving'+(mode==='Combined'?' · ! concern on one measure':'')+'</span>';
- const list=Array.from(selected,id=>farm.tiles[id]);
- $('selection').textContent=list.length?list.map(tileName).join(', '):'Click a square to inspect or buy it.';
- $('manage').disabled=!list.length;
- $('improvementMenu').disabled=farm.ended||!list.length||!Object.keys(changes).some(key=>list.every(t=>eligible(t,key)));
- if(list.length===1&&list[0].use){
-  const t=list[0],s=tileScores(t);
-  $('tileDetail').textContent=uses[t.current].label+' · Economic '+score(s.economic)+' · Ecological '+score(s.ecological)+' · Combined '+score(s.combined);
- }else $('tileDetail').textContent='Select eligible squares to install an improvement.';
- $('start').hidden=farm.started;$('start').disabled=!owned().length;
- $('one').disabled=$('five').disabled=!farm.started||farm.ended;
- $('weather').textContent=farm.weather?farm.weather.temp+' °C · '+farm.weather.rain+' mm rain':'Weather starts on Turn 1.';
- $('event').textContent=message;
- const current=farm.history.at(-1);
- const wet=farm.history.findLast(r=>r.runoff+r.pollutionPrevented+r.wetlandPrevented>0);
- $('pollution').hidden=!current;
- if(current){
-  const summary=r=>'Turn '+r.turn+': '+r.runoff.toFixed(2)+' model units of runoff pollution reached the creek. '+(r.pollutionPrevented>0?'Buffers prevented '+r.pollutionPrevented.toFixed(2)+' units. ':'')+(r.wetlandPrevented>0?'Wetlands prevented '+r.wetlandPrevented.toFixed(2)+' units.':'');
-  $('pollution').textContent=summary(current)+(wet&&wet!==current?' Last runoff event: '+summary(wet):'');
- }
- if(location.hash==='#records')renderRecords();
-}
-function renderRecords(){
- const headers=['Turn','Rain (mm)','Temp (°C)','Turn result (cr)','Net profit (cr)','Water supply','Creek quality','Runoff pollution (units)','Pollution prevented by buffers (units)','Pollution prevented by wetlands (units)','Emissions load (units)','Emissions score','Soil condition','Fertility','Habitat','Environment'];
- $('log').innerHTML='<thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+farm.history.slice().reverse().map(r=>'<tr>'+[r.turn,r.rain,r.temp,credit(r.earned),credit(r.profit),score(r.water),score(r.creek),r.runoff.toFixed(2),r.pollutionPrevented.toFixed(2),r.wetlandPrevented.toFixed(2),r.emissionsLoad.toFixed(2),score(r.emissions),score(r.soil),score(r.fert),score(r.bio),score(r.env)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody>';
- drawTrend($('chart'),'env',-5,5,score);
- const profits=farm.history.map(r=>r.profit);
- const low=Math.floor(Math.min(0,...profits)/100)*100;
- const high=Math.max(100,Math.ceil(Math.max(...profits,0)/100)*100);
- drawTrend($('profitChart'),'profit',low,high,credit);
-}
-function drawTrend(canvas,key,low,high,format){
- const ctx=canvas.getContext('2d'),W=canvas.width,H=canvas.height;
- ctx.clearRect(0,0,W,H);
- ctx.font='16px system-ui';
- const y=v=>16+(high-v)*(H-42)/(high-low);
- const x=t=>80+t*(W-108)/LIMIT;
- const stops=[...new Set([low,0,high])];
- ctx.fillStyle='#294638';
- for(const v of stops){
-  ctx.strokeStyle=v===0?'#789487':'#c6d2c5';
-  ctx.lineWidth=1;
-  ctx.beginPath();ctx.moveTo(x(0),y(v));ctx.lineTo(x(LIMIT),y(v));ctx.stroke();
-  ctx.fillText(format(v),9,y(v)+4);
- }
- for(const t of [0,25,50,75,100])ctx.fillText(String(t),x(t)-8,H-4);
- ctx.strokeStyle='#256346';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x(0),y(0));
- farm.history.forEach(r=>ctx.lineTo(x(r.turn),y(r[key])));
- ctx.stroke();
-}
-function popup(title,html,action){
- $('popup').innerHTML='<h2>'+title+'</h2>'+html;
- $('confirm').hidden=!action;
- $('confirm').onclick=()=>{if(action()){$('dialog').close();render()}};
- $('dialog').showModal();
-}
-function inspect(){
- const list=Array.from(selected,id=>farm.tiles[id]);
- if(!list.length)return;
- if(list.every(t=>!t.use)&&!farm.ended){
-  const options=Object.values(uses).map(u=>u.zone);
-  const zones=Array.from(new Set(options));
-  popup('Buy '+list.map(tileName).join(', '),'<p>'+[...new Set(list.map(t=>tileTerrain(t).label))].join(' · ')+'</p><label>Zone<select id="zone">'+zones.map(z=>'<option>'+z+'</option>').join('')+'</select></label><label>Enterprise<select id="use"></select></label><p id="quote"></p><p id="pickerError" role="status"></p>',()=>{
-   if(!buy(list,$('use').value)){$('pickerError').textContent='You need more cash for these squares.';return false}
-   message='Purchased '+list.map(tileName).join(', ')+'.';return true
-  });
-  const quote=()=>{
-   const key=$('use').value,u=uses[key];
-   $('quote').textContent='Purchase: '+credit(list.reduce((a,t)=>a+landCost(t,key),0))+' credits. Base operating result: '+credit(AREA*(u.revenue-u.cost))+' credits per square per turn before weather and land conditions.';
-  };
-  const pick=()=>{
-   $('use').innerHTML=Object.entries(uses).filter(([,u])=>u.zone===$('zone').value).map(([k,u])=>'<option value="'+k+'">'+u.label+'</option>').join('');
-   quote();
-  };
-  $('zone').onchange=pick;$('use').onchange=quote;pick();
- } else if(list.length===1&&list[0].use){
-  const t=list[0],s=tileScores(t);
-  popup(tileName(t)+' · '+uses[t.current].label,'<p>'+tileTerrain(t).label+'</p><p>Economic '+score(s.economic)+' · Ecological '+score(s.ecological)+' · Combined '+score(s.combined)+'</p><p>Recent operating result: '+credit(avg(t.recent))+' credits per turn.</p><p>Soil '+score(index((t.soil-t.base[0])/8))+' · Fertility '+score(index((t.fert-t.base[1])/8))+' · Habitat '+score(index((t.bio-t.base[2])/8))+'</p><p>Runoff pollution reaching the creek last turn: '+t.runoff.toFixed(2)+' model units. Buffers prevented '+(t.pollutionPrevented??0).toFixed(2)+' units. Wetlands prevented '+(t.wetlandPrevented??0).toFixed(2)+' units.</p><p>Improvements: '+(Object.keys(t.mods).map(k=>changes[k].label).join(', ')||'None')+'.</p>');
- }else popup('Selection','<p>Select one owned square to inspect it, or select a group of unowned squares to purchase them together.</p>');
-}
+function buy(list,key){if(!uses[key]||!list.length||list.some(t=>t.use))return false;const cost=list.reduce((s,t)=>s+landCost(t,key),0);if(cost>farm.cash)return false;farm.cash-=cost;list.forEach(t=>{t.use=key;t.current=key});return true}
+function improve(list,key){if(!changes[key]||!list.length||list.some(t=>!eligible(t,key)))return false;const cost=list.length*changes[key].price;if(cost>farm.cash)return false;farm.cash-=cost;list.forEach(t=>{t.mods[key]=true;if(key==='rotation')t.rotationStart=farm.turn});return true}
+function eligible(t,key){if(!t.use||t.mods[key]||!changes[key])return false;if(key==='buffer')return t.creek;if(key==='wetland')return t.use==='habitat'&&t.distance<=1&&!t.slope;if(key==='herd')return ['sheep','beef'].includes(t.use);if(key==='solar'||key==='clean')return t.use!=='habitat';return changes[key].zone===uses[t.use].zone}
+function advance(){if(!farm.started||farm.ended)return;farm.turn++;const w=farm.weather=weatherAt(farm.turn,farm.climate),tiles=owned();const irrigationDemand=w.rain<15?12*tiles.filter(t=>t.mods.irrigation).length:0;farm.water=bound(farm.water+w.rain*.43-climates[farm.climate].loss,0,100);const released=Math.min(farm.water,irrigationDemand);farm.water-=released;let earned=0,runoff=0,pollutionPrevented=0,wetlandPrevented=0,emissionsLoad=0,emissionsBase=0;for(const t of tiles){const habitat=t.use==='habitat',crop=uses[t.use].zone==='Crops',mods=t.mods,rotation=mods.rotation;const swap=rotation&&Math.floor((farm.turn-1-t.rotationStart)/5)%2===1;t.current=swap?(t.use==='chickpeas'?(farm.climate==='tropical'?'sorghum':'wheat'):'chickpeas'):t.use;const u=uses[t.current],legume=t.current==='chickpeas';const irrigation=t.mods.irrigation&&irrigationDemand?12*released/irrigationDemand:0;const friendly=tiles.some(other=>other!==t&&other.use==='habitat'&&neighbours(t,other));const intensive=['pigs','chickens'].includes(t.current);const heatLimit=t.current==='sorghum'?33:t.current==='beef'?31:28;const heat=Math.max(0,w.temp-heatLimit)*.035;const waterFactor=intensive?bound(.94-heat*.55+w.rain*.002,.68,1.08):bound(.62+(w.rain+irrigation)*.019-heat+(t.current==='sorghum'?.10:0)-(mods.cover&&w.rain<12?.045:0),.32,1.2);const pestPressure=crop?bound(.055+(w.temp-20)*.004+(w.rain>20?.045:0)-(friendly?.03:0)-(tiles.some(n=>n.mods.biodiversity&&neighbours(t,n))?.04:0),0,.2):0;const soilFactor=intensive?1:bound(.47+(t.soil+t.fert)/245,.39,1.26);const inputBoost=(mods.fertiliser?Math.max(0,(85-t.fert)*.003):0)+(mods.herbicide?.065:0);const yieldFactor=waterFactor*soilFactor*(1+inputBoost-pestPressure*(mods.pesticide?.2:1))*(friendly?1.045:1)*(mods.buffer?.85:1)*(mods.cover?.96:1);const revenue=AREA*u.revenue*yieldFactor;const manureNearby=mods.compost&&tiles.some(n=>uses[n.use].zone==='Livestock'&&neighbours(t,n));const cost=AREA*u.cost+(irrigation>0?5+irrigation*.32:0)+(rotation?2:0)+(mods.buffer?1:0)+(mods.fertiliser?7:0)+(mods.pesticide?5:0)+(mods.herbicide?4:0)+(mods.herd?2:0)+(mods.cover?2:0)+(mods.compost?(manureNearby?2:4):0)+(mods.biodiversity?1:0)+(mods.wetland?2:0)-(mods.tractor?8:0)-(mods.solar?5:0)-(mods.clean?3:0);const baselineLoad=habitat?.15:t.current==='beef'?4:t.current==='sheep'?2.6:intensive?2.2:1.5;emissionsBase+=baselineLoad;emissionsLoad+=Math.max(.1,baselineLoad+(mods.tractor?.6:0)+(mods.fertiliser?.35:0)+(irrigation>0?.4:0)-(mods.solar?.55:0)-(mods.clean?(mods.tractor?.85:.45):0));const margin=revenue-cost;t.recent=[...t.recent.slice(-4),margin];earned+=margin;const erosive=Math.max(0,w.rain-18)/10;const covered=habitat||rotation||mods.cover||mods.herd;const erosionWithoutBuffer=erosive*(covered?.16:crop?1.05:.59)*(t.slope?1.4:1)*(mods.herbicide?1.2:1);const erosion=erosionWithoutBuffer*(t.mods.buffer?.78:1);const filtered=tiles.some(other=>other.mods.buffer&&neighbours(t,other));const reachesCreek=t.distance<2?1:.35;const nutrients=erosive*(mods.fertiliser?.32:0)+erosive*(mods.compost?.12:0)+erosive*(intensive?.46:0);const unfiltered=(erosionWithoutBuffer+nutrients)*reachesCreek;const afterBuffer=(erosion+nutrients)*reachesCreek*(filtered?.22:1);const wetland=tiles.some(n=>n.mods.wetland&&neighbours(t,n));t.runoff=afterBuffer*(wetland?.45:1);t.pollutionPrevented=unfiltered-afterBuffer;t.wetlandPrevented=afterBuffer-t.runoff;pollutionPrevented+=t.pollutionPrevented;wetlandPrevented+=t.wetlandPrevented;runoff+=t.runoff;t.soil=bound(t.soil+(habitat?.72:rotation?.43:t.mods.buffer?.09:crop?-.32:-.12)-erosion+(mods.herd?.46:0)+(mods.cover?.37:0)+(mods.compost?.23:0)-(intensive?.14:0),0,100);t.fert=bound(t.fert+(habitat?.43:rotation?(legume?.9:-.33):legume?.38:crop?-.62:-.16)-erosion*.21+(mods.fertiliser?.65:0)+(mods.compost?.45:0)+(mods.cover?.24:0)+(mods.herd?.25:0),0,100);t.bio=bound(t.bio+(habitat?.85:rotation?.23:crop?-.24:-.07)+(friendly?.13:0)+(mods.buffer?.68:0)+(mods.cover?.27:0)+(mods.herd?.16:0)+(mods.biodiversity?.52:0)+(mods.wetland?.43:0)-(mods.pesticide?.58:0)-(mods.herbicide?.23:0),0,100)}farm.creek=bound(farm.creek+.63+Math.min(1.15,tiles.filter(t=>t.mods.buffer).length*.24)-runoff*.9,0,100);farm.cash+=earned;const emissionsScore=index((emissionsBase-emissionsLoad)*4/tiles.length);const record={turn:farm.turn,cash:farm.cash,profit:farm.cash-START,earned,runoff,pollutionPrevented,wetlandPrevented,emissionsLoad,emissionsScore,...w};farm.history.push(record);const m=measurements(),profit=record.profit;Object.assign(record,m);const crisis=farm.cash< -300||Math.min(m.creek,m.soil,m.fert)< -3.5;farm.stress=crisis?farm.stress+1:0;const warnings=[];if(farm.cash<400)warnings.push('Cash is low.');if(m.creek<=-2)warnings.push('Creek quality is declining. Try protecting nearby squares.');if(m.soil<=-2||m.fert<=-2)warnings.push('Soil or fertility is declining. Check the Ecological map.');const detail=runoff>1.2?'Rain carried pollution towards the creek.':released>0?'Irrigation used stored water.':w.rain===0?'A dry turn reduced production.':'Check the map for changes.';message='Turn '+farm.turn+' earned '+credit(earned)+' credits. '+detail+' '+warnings.join(' ');if(farm.stress>=3){farm.ended=true;message='Farm collapsed after three turns in crisis. '+message}else if(farm.turn===LIMIT){farm.ended=true;message=(profit>0&&m.env>=0&&Math.min(m.creek,m.soil,m.fert,m.bio,m.water,m.emissions)>=-2?'Goal met: profitable farm and stable or improving environment. ':'Goal missed. Check profit and the environmental measures in Farm records. ')+message}}
+function render(){const m=measurements();$('climate').value=farm.climate;$('climate').disabled=owned().length>0||farm.started;$('climateSetup').hidden=farm.started;$('biome').textContent=climates[farm.climate].label;$('climateNote').textContent=climates[farm.climate].note;$('stats').innerHTML=[['Turn',farm.turn+' / 100'],['Cash',credit(farm.cash)+' cr'],['Net profit',credit(farm.cash-START)+' cr'],['Environment',score(m.env)],['Creek quality',score(m.creek)]].map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('');for(const button of $('modes').children)button.setAttribute('aria-pressed',button.textContent===mode);const plain=modes.indexOf(mode)<2;const focus=document.activeElement?.dataset.tile;$('grid').innerHTML=farm.tiles.map(t=>{const s=tileScores(t),current=s[mode.toLowerCase()],land=t.use&&uses[t.current];const colour=!land?'#e3e8df':plain?landColour[land.zone]:palette[round(current)+5];const value=!land?'–':plain?land.icon:score(current);const icons=Object.keys(t.mods).map(k=>changes[k].icon).join(' ');const terrain=tileTerrain(t);const mark=land&&s.warning&&mode==='Combined'?'<span class="warn" aria-label="Warning">!</span>':'';return '<button class="tile'+(selected.has(t.id)?' selected':'')+'" style="background:'+colour+';--terrain:'+terrain.colour+'" data-tile="'+t.id+'" aria-label="'+tileName(t)+' '+(land?land.label:'unowned')+' '+terrain.label+(plain?'':' '+value)+'" aria-pressed="'+selected.has(t.id)+'"><span>'+tileName(t)+'</span><span>'+value+(mode==='Improvements'&&icons?' · '+icons:'')+'</span><span class="terrain">'+terrain.short+'</span>'+mark+'</button>'}).join('');if(focus!==undefined)$('grid').querySelector('[data-tile="'+focus+'"]')?.focus();$('legend').innerHTML=plain?Object.entries(landColour).map(([k,v])=>'<span class="swatch" style="background:'+v+'">'+k+'</span>').join('')+'<span>Grey: unowned</span>'+(mode==='Improvements'?'<span>Select a square to see its installed improvements.</span>':''):[-5,-3,0,3,5].map(x=>'<span class="swatch" style="background:'+palette[x+5]+'">'+score(x)+'</span>').join('')+'<span>Declining to improving'+(mode==='Combined'?'. ! = concern on one measure':'')+'</span>';const list=Array.from(selected,id=>farm.tiles[id]);$('selection').textContent=list.length?list.map(tileName).join(', '):'Click a square to inspect or buy it.';$('manage').disabled=!list.length;$('improvementMenu').disabled=farm.ended||!list.length||!Object.keys(changes).some(key=>list.every(t=>eligible(t,key)));if(list.length===1&&list[0].use){const t=list[0],s=tileScores(t);$('tileDetail').textContent=uses[t.current].label+' · Economic '+score(s.economic)+' · Ecological '+score(s.ecological)+' · Combined '+score(s.combined)}else $('tileDetail').textContent='Select eligible squares to install an improvement.';$('start').hidden=farm.started;$('start').disabled=!owned().length;$('one').disabled=$('five').disabled=!farm.started||farm.ended;$('weather').textContent=farm.weather?farm.weather.temp+' °C · '+farm.weather.rain+' mm rain':'Weather starts on Turn 1.';$('event').textContent=message;const current=farm.history.at(-1);const wet=farm.history.findLast(r=>r.runoff+r.pollutionPrevented+r.wetlandPrevented>0);$('pollution').hidden=!current;if(current){const summary=r=>'Turn '+r.turn+': '+r.runoff.toFixed(2)+' model units of runoff pollution reached the creek. '+(r.pollutionPrevented>0?'Buffers prevented '+r.pollutionPrevented.toFixed(2)+' units. ':'')+(r.wetlandPrevented>0?'Wetlands prevented '+r.wetlandPrevented.toFixed(2)+' units.':'');$('pollution').textContent=summary(current)+(wet&&wet!==current?' Last runoff event: '+summary(wet):'')}if(location.hash==='#records')renderRecords()}
+function renderRecords(){const headers=['Turn','Rain (mm)','Temp (°C)','Turn result (cr)','Net profit (cr)','Water supply','Creek quality','Runoff pollution (units)','Pollution prevented by buffers (units)','Pollution prevented by wetlands (units)','Emissions load (units)','Emissions score','Soil condition','Fertility','Habitat','Environment'];$('log').innerHTML='<thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+farm.history.slice().reverse().map(r=>'<tr>'+[r.turn,r.rain,r.temp,credit(r.earned),credit(r.profit),score(r.water),score(r.creek),r.runoff.toFixed(2),r.pollutionPrevented.toFixed(2),r.wetlandPrevented.toFixed(2),r.emissionsLoad.toFixed(2),score(r.emissions),score(r.soil),score(r.fert),score(r.bio),score(r.env)].map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody>';drawTrend($('chart'),'env',-5,5,score);const profits=farm.history.map(r=>r.profit);const low=Math.floor(Math.min(0,...profits)/100)*100;const high=Math.max(100,Math.ceil(Math.max(...profits,0)/100)*100);drawTrend($('profitChart'),'profit',low,high,credit)}
+function drawTrend(canvas,key,low,high,format){const ctx=canvas.getContext('2d'),W=canvas.width,H=canvas.height;ctx.clearRect(0,0,W,H);ctx.font='16px system-ui';const y=v=>16+(high-v)*(H-42)/(high-low);const x=t=>80+t*(W-108)/LIMIT;const stops=[...new Set([low,0,high])];ctx.fillStyle='#294638';for(const v of stops){ctx.strokeStyle=v===0?'#789487':'#c6d2c5';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x(0),y(v));ctx.lineTo(x(LIMIT),y(v));ctx.stroke();ctx.fillText(format(v),9,y(v)+4)}for(const t of [0,25,50,75,100])ctx.fillText(String(t),x(t)-8,H-4);ctx.strokeStyle='#256346';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x(0),y(0));farm.history.forEach(r=>ctx.lineTo(x(r.turn),y(r[key])));ctx.stroke()}
+function popup(title,html,action){$('popup').innerHTML='<h2>'+title+'</h2>'+html;$('confirm').hidden=!action;$('confirm').onclick=()=>{if(action()){$('dialog').close();render()}};$('dialog').showModal()}
+function inspect(){const list=Array.from(selected,id=>farm.tiles[id]);if(!list.length)return;if(list.every(t=>!t.use)&&!farm.ended){const options=Object.values(uses).map(u=>u.zone),zones=Array.from(new Set(options));popup('Buy '+list.map(tileName).join(', '),'<p>'+[...new Set(list.map(t=>tileTerrain(t).label))].join(' · ')+'</p><label>Zone<select id="zone">'+zones.map(z=>'<option>'+z+'</option>').join('')+'</select></label><label>Enterprise<select id="use"></select></label><p id="quote"></p><p id="pickerError" role="status"></p>',()=>{if(!buy(list,$('use').value)){$('pickerError').textContent='You need more cash for these squares.';return false}message='Purchased '+list.map(tileName).join(', ')+'.';return true});const quote=()=>{const key=$('use').value,u=uses[key];$('quote').textContent='Purchase: '+credit(list.reduce((a,t)=>a+landCost(t,key),0))+' credits. Base operating result: '+credit(AREA*(u.revenue-u.cost))+' credits per square per turn before weather and land conditions.'};const pick=()=>{$('use').innerHTML=Object.entries(uses).filter(([,u])=>u.zone===$('zone').value).map(([k,u])=>'<option value="'+k+'">'+u.label+'</option>').join('');quote()};$('zone').onchange=pick;$('use').onchange=quote;pick()}else if(list.length===1&&list[0].use){const t=list[0],s=tileScores(t);popup(tileName(t)+' · '+uses[t.current].label,'<p>'+tileTerrain(t).label+'</p><p>Economic '+score(s.economic)+' · Ecological '+score(s.ecological)+' · Combined '+score(s.combined)+'</p><p>Recent operating result: '+credit(avg(t.recent))+' credits per turn.</p><p>Soil '+score(index((t.soil-t.base[0])/8))+' · Fertility '+score(index((t.fert-t.base[1])/8))+' · Habitat '+score(index((t.bio-t.base[2])/8))+'</p><p>Runoff pollution reaching the creek last turn: '+t.runoff.toFixed(2)+' model units. Buffers prevented '+(t.pollutionPrevented??0).toFixed(2)+' units. Wetlands prevented '+(t.wetlandPrevented??0).toFixed(2)+' units.</p><p>Improvements: '+(Object.keys(t.mods).map(k=>changes[k].label).join(', ')||'None')+'.</p>')}else popup('Selection','<p>Select one owned square to inspect it, or select a group of unowned squares to purchase them together.</p>')}
 function go(count){for(let i=0;i<count&&!farm.ended;i++)advance();render()}
 $('terrainLegend').innerHTML='<span>Terrain outlines</span>'+Object.values(terrainStyles).map(t=>'<span class="swatch terrain-key" style="--terrain:'+t.colour+'">'+t.label+'</span>').join('');
 $('modes').innerHTML=modes.map(m=>'<button type="button">'+m+'</button>').join('');
 $('modes').onclick=e=>{if(e.target.tagName==='BUTTON'){mode=e.target.textContent;render()}};
-$('grid').onclick=e=>{
- const cell=e.target.closest('[data-tile]');if(!cell)return;
- const id=Number(cell.dataset.tile);
- if($('multi').checked){if(selected.has(id))selected.delete(id);else selected.add(id);render()}
- else{selected=new Set([id]);render();inspect()}
-};
+$('grid').onclick=e=>{const cell=e.target.closest('[data-tile]');if(!cell)return;const id=Number(cell.dataset.tile);if($('multi').checked){if(selected.has(id))selected.delete(id);else selected.add(id);render()}else{selected=new Set([id]);render();inspect()}};
 $('multi').onchange=()=>{selected.clear();render()};
 $('manage').onclick=inspect;
 const upgradeGroups=[...new Set(Object.values(changes).map(c=>c.group))];
 $('help').onclick=()=>popup('Improvement guide',upgradeGroups.map(group=>'<details><summary>'+group+'</summary>'+Object.values(changes).filter(c=>c.group===group).map(c=>'<p><strong>'+c.label+'</strong> · '+c.price+' credits per square. '+c.info+'</p>').join('')+'</details>').join(''));
-$('improvementMenu').onclick=()=>{
- const list=Array.from(selected,id=>farm.tiles[id]);
- const options=Object.entries(changes).filter(([key])=>list.every(t=>eligible(t,key)));
- popup('Improve '+list.map(tileName).join(', '),'<label>Improvement<select id="upgrade">'+upgradeGroups.map(group=>{
-  const items=options.filter(([,c])=>c.group===group);
-  return items.length?'<optgroup label="'+group+'">'+items.map(([key,c])=>'<option value="'+key+'">'+c.label+'</option>').join('')+'</optgroup>':'';
- }).join('')+'</select></label><p id="upgradeSummary"></p><p id="pickerError" role="status"></p>',()=>{
-  const key=$('upgrade').value, c=changes[key];
-  if(!improve(list,key)){$('pickerError').textContent='You need more cash or an eligible selection.';return false}
-  message=c.label+' installed on '+list.map(tileName).join(', ')+'.';return true;
- });
- const quote=()=>{
-  const c=changes[$('upgrade').value];
-  $('upgradeSummary').textContent=c.info+' Cost for '+list.length+' square(s): '+credit(c.price*list.length)+' credits.';
-  $('pickerError').textContent='';
- };
- $('upgrade').onchange=quote;
- quote();
-};
+$('improvementMenu').onclick=()=>{const list=Array.from(selected,id=>farm.tiles[id]);const options=Object.entries(changes).filter(([key])=>list.every(t=>eligible(t,key)));popup('Improve '+list.map(tileName).join(', '),'<label>Improvement<select id="upgrade">'+upgradeGroups.map(group=>{const items=options.filter(([,c])=>c.group===group);return items.length?' <optgroup label="'+group+'">'+items.map(([key,c])=>'<option value="'+key+'">'+c.label+'</option>').join('')+'</optgroup>':''}).join('')+'</select></label><p id="upgradeSummary"></p><p id="pickerError" role="status"></p>',()=>{const key=$('upgrade').value,c=changes[key];if(!improve(list,key)){$('pickerError').textContent='You need more cash or an eligible selection.';return false}message=c.label+' installed on '+list.map(tileName).join(', ')+'.';return true});const quote=()=>{const c=changes[$('upgrade').value];$('upgradeSummary').textContent=c.info+' Cost for '+list.length+' square(s): '+credit(c.price*list.length)+' credits.';$('pickerError').textContent=''};$('upgrade').onchange=quote;quote()};
 $('climate').onchange=()=>{farm=makeFarm($('climate').value);selected.clear();render()};
 $('close').onclick=()=>$('dialog').close();
 $('start').onclick=()=>popup('Start farm','<p>You will carry '+credit(farm.cash)+' credits into the first turn.</p><p>Run one turn to see production and changes to the environment.</p>',()=>{farm.started=true;mode='Combined';message='Farm started. Select Next turn.';return true});
 $('one').onclick=()=>go(1);$('five').onclick=()=>go(5);
 $('reset').onclick=()=>popup('Reset farm','<p>This clears the farm and turn history. The weather sequence will repeat.</p>',()=>{farm=makeFarm(farm.climate);selected.clear();mode='Land use';message='Buy at least one square and keep some cash for running costs.';return true});
-function route(){
- const records=location.hash==='#records';
- $('farm').hidden=records;$('records').hidden=!records;
- $('route').href=records?'#farm':'#records';$('route').textContent=records?'Back to farm':'Farm records';
- if(records)renderRecords();
-}
+function route(){const records=location.hash==='#records';$('farm').hidden=records;$('records').hidden=!records;$('route').href=records?'#farm':'#records';$('route').textContent=records?'Back to farm':'Farm records';if(records)renderRecords()}
 window.addEventListener('hashchange',route);
 render();route();
 </script>
